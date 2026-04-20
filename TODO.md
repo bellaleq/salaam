@@ -1,0 +1,64 @@
+# Task: Build Hamsafar Ride-Sharing Platform
+
+## Plan
+- [x] Step 1: Setup & Configuration
+  - [x] Install required dependencies (i18next, @googlemaps/js-api-loader)
+  - [x] Initialize Supabase backend
+  - [x] Create database schema (users, drivers, trips, wallets, ratings)
+  - [x] Setup design system (colors, glassmorphism effects)
+  - [x] Create type definitions
+- [x] Step 2: Core Infrastructure
+  - [x] Setup i18next for multi-language support (Farsi, Pashto, English)
+  - [x] Create AuthContext with role-based access
+  - [x] Create LanguageContext
+  - [x] Create API layer for database operations
+  - [x] Setup Google Maps integration utilities
+- [x] Step 3: Authentication & Layout
+  - [x] Create Login page
+  - [x] Create Signup page
+  - [x] Create Forgot Password page
+  - [x] Create Header with language switcher and auth status
+  - [x] Create layout components (PassengerLayout, DriverLayout, AdminLayout)
+- [x] Step 4: Landing Page
+  - [x] Create modern landing page with hero section
+  - [x] Add features showcase
+  - [x] Add app download section
+  - [x] Create footer
+- [x] Step 5: Passenger Dashboard
+  - [x] Create ride request form with Google Maps
+  - [x] Create trip history page
+  - [x] Create wallet page
+  - [x] Create profile settings page
+  - [x] Create rating system
+- [x] Step 6: Driver Dashboard
+  - [x] Create driver registration/document upload
+  - [x] Create online/offline toggle
+  - [x] Create ride requests list
+  - [x] Create earnings dashboard
+  - [x] Create driver trip history
+- [x] Step 7: Admin Panel
+  - [x] Create user management page
+  - [x] Create driver approval page
+  - [x] Create trip monitoring page
+  - [x] Create analytics dashboard with charts
+- [x] Step 8: Advanced Features
+  - [x] Implement live driver tracking simulation
+  - [x] Create ride matching algorithm
+  - [x] Implement pricing calculation
+  - [x] Add real-time notifications
+  - [x] Setup Supabase Realtime for live updates
+- [x] Step 9: Final Polish
+  - [x] Run lint and fix all issues
+  - [x] Test all features
+  - [x] Verify responsive design
+  - [x] Check multi-language functionality
+
+## Notes
+- Using Supabase for backend with role-based access (passenger, driver, admin)
+- Google Maps JavaScript API for mapping features (API key needs to be configured in secrets)
+- i18next for multi-language support (Farsi, Pashto, English)
+- Glassmorphism design with sky blue and dark blue colors
+- First registered user becomes admin automatically
+- Image upload for driver documents and profile pictures
+- All core features implemented successfully
+
